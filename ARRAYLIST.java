@@ -40,7 +40,8 @@ class arraylst{
         b.add(30);  
         al.removeAll(b);
         System.out.println(al);
-
+        System.out.println(al.size());
+        al.trimToSize();
 
 
     }
