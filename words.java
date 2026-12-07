@@ -17,7 +17,5 @@ public class words{
         Scanner sc=new Scanner(System.in);
         String s="how are u";
         System.out.println(noofwords(s));
-
-
     }
 }
