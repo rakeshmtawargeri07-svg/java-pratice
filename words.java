@@ -1,7 +1,6 @@
 import java.util.Scanner;
 
 public class words{
-
     public static int noofwords(String s){
 
     int count=0;
