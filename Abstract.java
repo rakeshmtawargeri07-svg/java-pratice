@@ -70,8 +70,5 @@ class Abstract {
         circleee c=new circleee();
 
         geometry.perm(s);
-    
-
-    
-    }
+       }
 }
