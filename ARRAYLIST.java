@@ -14,6 +14,7 @@ class arraylst{
         al2.add(20);
         al2.add(30);
         al2.add(40);
+
         
         //adding al2 in al
         al.addAll(al2);
