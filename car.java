@@ -15,8 +15,6 @@ class car{
         car1.milestokms();
         car1 bmw=new car1();
         bmw.carmailage();
-
-        
         
     }
 }
