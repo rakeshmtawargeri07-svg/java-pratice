@@ -5,9 +5,7 @@ public class ARRAY1{
         for(int i=0;i<arr.length;i++){
             a=a*arr[i];
         }
-
         return a;
-
     }
     public static void main(String []args){
         int result=multi();
