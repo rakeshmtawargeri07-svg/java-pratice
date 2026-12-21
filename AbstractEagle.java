@@ -27,9 +27,6 @@ class serpanteagle extends eagle{
 
 class eagleee{
     public static void main(String [] args){
-
-
-
     serpanteagle se=new serpanteagle();
     se.fly();   
     se.eat();
