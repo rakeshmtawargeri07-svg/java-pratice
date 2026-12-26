@@ -42,8 +42,13 @@ class arraylst{
         b.add(30);  
         al.removeAll(b);
         System.out.println(al);
+        //size of arraylist i.e = elements present in arraylist
         System.out.println(al.size());
+        //we know defaultly arraylist has conytainer of 10 if if we use only 5 6 or 2 its size rremains 10 so to make it memory 
+        //efficient we can use trimToSize() method which will remove extra space and make it memory efficient
         al.trimToSize();
+        //true or false based on if an array contains the element
+        System.out.println(al.contains(20));
 
 
     }
